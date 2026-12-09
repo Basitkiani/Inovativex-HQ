@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { ArrowLeft } from "lucide-react";
+export default function NotFound(){return <section className="closing-cta"><div className="eyebrow purple">404 · PAGE NOT FOUND</div><h2>This page took<br/>a different turn.</h2><p>The page you’re looking for may have moved or no longer exists.</p><Link className="button button-dark" href="/"><ArrowLeft size={16}/> Back to home</Link></section>}
